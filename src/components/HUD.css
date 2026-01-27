@@ -1,0 +1,71 @@
+.hud {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: linear-gradient(145deg, #2d3436, #1e272e);
+  padding: 1rem 2rem;
+  border-radius: 15px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hud-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+}
+
+.hud-label {
+  font-size: 0.8rem;
+  color: #b2bec3;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.3rem;
+}
+
+.hud-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.score-value {
+  color: #ffeaa7;
+}
+
+.remaining-value {
+  color: #74b9ff;
+}
+
+.lives-section {
+  min-width: 100px;
+}
+
+.lives-display {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.life {
+  font-size: 1.5rem;
+  transition: transform 0.2s;
+}
+
+.life.lost {
+  opacity: 0.5;
+}
+
+.mode-section {
+  flex: 1;
+  min-width: 150px;
+}
+
+.hud-target {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #55efc4;
+  text-align: center;
+}

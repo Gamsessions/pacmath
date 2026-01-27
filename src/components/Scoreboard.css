@@ -1,0 +1,114 @@
+.scoreboard-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.scoreboard-title {
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+  margin-bottom: 2rem;
+}
+
+.no-scores {
+  font-size: 1.3rem;
+  color: #ffeaa7;
+  margin-bottom: 2rem;
+}
+
+.scores-table {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 1rem;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 2rem;
+}
+
+.table-header,
+.score-row {
+  display: grid;
+  grid-template-columns: 50px 1fr 80px 100px 60px;
+  padding: 0.8rem 1rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.table-header {
+  font-weight: bold;
+  color: #ffeaa7;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.score-row {
+  color: white;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.score-row:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.score-row.top-1 {
+  background: linear-gradient(90deg, rgba(255, 215, 0, 0.3), transparent);
+}
+
+.score-row.top-2 {
+  background: linear-gradient(90deg, rgba(192, 192, 192, 0.3), transparent);
+}
+
+.score-row.top-3 {
+  background: linear-gradient(90deg, rgba(205, 127, 50, 0.3), transparent);
+}
+
+.rank-col {
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.name-col {
+  font-weight: bold;
+}
+
+.score-col {
+  text-align: right;
+  color: #55efc4;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.mode-col {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #b2bec3;
+}
+
+.level-col {
+  text-align: center;
+}
+
+.back-button {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.back-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
