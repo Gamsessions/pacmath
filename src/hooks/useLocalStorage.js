@@ -26,7 +26,7 @@ export const useLocalStorage = (key, initialValue) => {
 
 // High score specific hook
 export const useHighScores = () => {
-  const [scores, setScores] = useLocalStorage('numberMunchersHighScores', []);
+  const [scores, setScores] = useLocalStorage('pacMathHighScores', []);
 
   const addScore = (name, score, mode, level) => {
     const newScore = {

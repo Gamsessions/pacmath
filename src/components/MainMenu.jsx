@@ -4,7 +4,7 @@ import './MainMenu.css';
 const MainMenu = ({ onStartGame, onShowScoreboard }) => {
   return (
     <div className="main-menu">
-      <h1 className="game-title">Number Munchers</h1>
+      <h1 className="game-title">PacMath</h1>
       <p className="subtitle">Choose a game mode!</p>
 
       <div className="mode-buttons">
